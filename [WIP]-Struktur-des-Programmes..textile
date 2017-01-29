@@ -1,0 +1,15 @@
+pir-radiostation-analyser.exe (Wurzel)
+|
+| - log (Enthält alle logs die Operationen und Ergebnisse aufzeigen)
+| | - log_yyyy_mm_dd.txt
+| | - weitere logs...
+| 
+| - radio (Enthält die beobachteten Radiosender)
+| | 
+| | - ffn
+| | | - ffn_yyyy_mm_dd. (format noch offen, soll einfach zum darstellen in html sein (evtl. json))
+| |
+| | - wdr
+| | | - wdr_yyyy_mm_dd.
+| |
+| | - weitere Sender
