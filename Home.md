@@ -11,5 +11,6 @@ Welcome to the pir-radiostation-analyser wiki!
 * Radio Osnabrück: www.osradio.de (keine Angabe über laufende Titel gefunden!)
 * ffn: http://www.ffn.de/musik/playlist (Titelliste)
 * Antenne Niedersachsen: http://www.antenne.com/musik/titelsuche/ (nicht per einfachem HTML auslesbar)
+* Sämtliche WDR-Radios: http://www1.wdr.de/unternehmen/der-wdr/serviceangebot/digitalradio/webradio-100.html
 
 
