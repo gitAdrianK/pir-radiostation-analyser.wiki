@@ -8,4 +8,5 @@
 * Funkhaus Europa: http://www.wdr.de/radio/radiotext/streamtitle_fhe.txt
 * Kiraka: http://www.wdr.de/radio/radiotext/streamtitle_kiraka.txt
 * WDR-Event: http://www.wdr.de/radio/radiotext/streamtitle_event.txt
+
 Es scheint so als würden jedoch nicht immer nur die Titel angezeigt sondern auch veschiedene andere Texte. Diese sollten/müssen gefiltert werden.
