@@ -17,7 +17,7 @@
 * NDR Info: http://www.ndr.de/public/radio_playlists/ndrinfo.json
 * NDR Kultur: http://www.ndr.de/public/radio_playlists/ndrkultur.json
 * NJOY: http://www.ndr.de/public/radio_playlists/njoy.json
-* NDR Blue: htts://www.ndr.de/public/radio_playlists/ndrblue.json
+* NDR Blue: http://www.ndr.de/public/radio_playlists/ndrblue.json
 * NDR Plus: http://www.ndr.de/public/radio_playlists/ndrplus.json
 * Antenne Niedersachsen On Air: http://np.radioplayer.de/qp/v3/onair?rpIds=29&nameSize=200&artistNameSize=200&descriptionSize=200&callback=radioplayer.playing.receive
 * Antenne Niedersachsen 80er: http://np.radioplayer.de/qp/v3/onair?rpIds=31&nameSize=200&artistNameSize=200&descriptionSize=200&callback=radioplayer.playing.receive
