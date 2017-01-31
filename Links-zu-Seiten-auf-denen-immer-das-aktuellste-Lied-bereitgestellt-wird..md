@@ -9,17 +9,16 @@
 * Kiraka: http://www.wdr.de/radio/radiotext/streamtitle_kiraka.txt
 * WDR-Event: http://www.wdr.de/radio/radiotext/streamtitle_event.txt
 * ffn: http://np.radioplayer.de/qp/v3/onair?rpIds=26&nameSize=200&artistNameSize=200&descriptionSize=200&callback=radioplayer.playing.receive
-* NDR 1 Niedersachsen: https://www.ndr.de/public/radio_playlists/ndr1niedersachsen.json
-* NDR 1 Radio MV: https://www.ndr.de/public/radio_playlists/ndr1radiomv.json
-* NDR Welle Nord: https://www.ndr.de/public/radio_playlists/ndr1wellenord.json
-* NDR 90,3: https://www.ndr.de/public/radio_playlists/ndr903.json
-* NDR 2: https://www.ndr.de/public/radio_playlists/ndr2.json
-* NDR Info: https://www.ndr.de/public/radio_playlists/ndrinfo.json
-* NDR Kultur: https://www.ndr.de/public/radio_playlists/ndrkultur.json
-* NJOY: https://www.ndr.de/public/radio_playlists/njoy.json
-* NDR Info: https://www.ndr.de/public/radio_playlists/ndrinfo.json
-* NDR Blue: https://www.ndr.de/public/radio_playlists/ndrblue.json
-* NDR Plus: https://www.ndr.de/public/radio_playlists/ndrplus.json
+* NDR 1 Niedersachsen: http://www.ndr.de/public/radio_playlists/ndr1niedersachsen.json
+* NDR 1 Radio MV: http://www.ndr.de/public/radio_playlists/ndr1radiomv.json
+* NDR Welle Nord: http://www.ndr.de/public/radio_playlists/ndr1wellenord.json
+* NDR 90,3: http://www.ndr.de/public/radio_playlists/ndr903.json
+* NDR 2: http://www.ndr.de/public/radio_playlists/ndr2.json
+* NDR Info: http://www.ndr.de/public/radio_playlists/ndrinfo.json
+* NDR Kultur: http://www.ndr.de/public/radio_playlists/ndrkultur.json
+* NJOY: http://www.ndr.de/public/radio_playlists/njoy.json
+* NDR Blue: htts://www.ndr.de/public/radio_playlists/ndrblue.json
+* NDR Plus: http://www.ndr.de/public/radio_playlists/ndrplus.json
 * Antenne Niedersachsen On Air: http://np.radioplayer.de/qp/v3/onair?rpIds=29&nameSize=200&artistNameSize=200&descriptionSize=200&callback=radioplayer.playing.receive
 * Antenne Niedersachsen 80er: http://np.radioplayer.de/qp/v3/onair?rpIds=31&nameSize=200&artistNameSize=200&descriptionSize=200&callback=radioplayer.playing.receive
 * Antenne Niedersachsen 90er: http://np.radioplayer.de/qp/v3/onair?rpIds=422&nameSize=200&artistNameSize=200&descriptionSize=200&callback=radioplayer.playing.receive
